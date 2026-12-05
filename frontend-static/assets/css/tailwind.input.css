@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@source "../../**/*.html";
+@source "../js/**/*.js";
+
+@theme {
+    --color-brandBg: #020617;
+    --color-brandCard: #0f172a;
+    --color-brandText: #f1f5f9;
+    --color-brandMuted: #94a3b8;
+    --color-brandAccent: #22d3ee;
+    --color-brandSuccess: #34d399;
+    --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}
